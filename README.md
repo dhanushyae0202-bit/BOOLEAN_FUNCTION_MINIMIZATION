@@ -41,6 +41,8 @@ Developed by: RegisterNumber:*/
 **RTL realization**
 
 **Output:**
+<img width="1920" height="1080" alt="Screenshot (106)" src="https://github.com/user-attachments/assets/b6ca82d5-43b7-496c-8643-cbd0326dcf1f" />
+
 
 **RTL**
 
